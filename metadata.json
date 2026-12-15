@@ -1,0 +1,6 @@
+{
+  "name": "Várzea Arquitetura",
+  "description": "Estúdio de arquitetura contemporânea, paisagismo e interiores em São Paulo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
