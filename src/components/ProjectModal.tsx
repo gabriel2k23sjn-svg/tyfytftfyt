@@ -52,11 +52,11 @@ export function ProjectModal({ project, onClose, onSelectProject }: ProjectModal
       onClick={onClose}
     >
       <div
-        className="relative w-full max-w-4xl bg-[#F8F8F6] rounded-xl border border-[#E2E2DE] overflow-hidden my-auto"
+        className="relative w-full max-w-4xl bg-[#F4F6F5] rounded-xl border border-[#DCE3DF] overflow-hidden my-auto"
         onClick={(event) => event.stopPropagation()}
       >
-        <div className="flex items-center justify-between gap-4 px-6 py-4 border-b border-[#E2E2DE] bg-white">
-          <div className="flex items-center gap-2 text-xs text-[#52545C]">
+        <div className="flex items-center justify-between gap-4 px-6 py-4 border-b border-[#DCE3DF] bg-white">
+          <div className="flex items-center gap-2 text-xs text-[#4A5752]">
             <span>{project.category}</span>
             <span aria-hidden="true">·</span>
             <span className="font-mono tabular-nums">{project.year}</span>
@@ -66,13 +66,13 @@ export function ProjectModal({ project, onClose, onSelectProject }: ProjectModal
             type="button"
             onClick={onClose}
             aria-label="Fechar ficha técnica do projeto"
-            className="inline-flex items-center justify-center w-10 h-10 rounded-lg text-[#141518] hover:bg-[#EFEFE9] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
+            className="inline-flex items-center justify-center w-10 h-10 rounded-lg text-[#111916] hover:bg-[#E8ECEA] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E]"
           >
             <X className="w-5 h-5" />
           </button>
         </div>
 
-        <div className="w-full h-64 sm:h-96 border-b border-[#E2E2DE] bg-[#EFEFE9]">
+        <div className="w-full h-64 sm:h-96 border-b border-[#DCE3DF] bg-[#E8ECEA]">
           {project.isBlueprintPlate ? (
             <BlueprintPlate />
           ) : (
@@ -88,43 +88,43 @@ export function ProjectModal({ project, onClose, onSelectProject }: ProjectModal
         <div className="p-6 sm:p-8">
           <h3
             id="project-modal-title"
-            className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#141518]"
+            className="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#111916]"
           >
             {project.title}
           </h3>
 
-          <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-4 py-4 border-y border-[#E2E2DE]">
+          <div className="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-4 py-4 border-y border-[#DCE3DF]">
             <div>
-              <p className="text-xs text-[#52545C]">Localização</p>
-              <p className="mt-1 text-sm font-semibold text-[#141518]">{project.location}</p>
+              <p className="text-xs text-[#4A5752]">Localização</p>
+              <p className="mt-1 text-sm font-semibold text-[#111916]">{project.location}</p>
             </div>
             <div>
-              <p className="text-xs text-[#52545C]">Área construída</p>
-              <p className="mt-1 text-sm font-mono tabular-nums font-semibold text-[#141518]">
+              <p className="text-xs text-[#4A5752]">Área construída</p>
+              <p className="mt-1 text-sm font-mono tabular-nums font-semibold text-[#111916]">
                 {project.areaSqm}
               </p>
             </div>
             <div>
-              <p className="text-xs text-[#52545C]">Ano de entrega</p>
-              <p className="mt-1 text-sm font-mono tabular-nums font-semibold text-[#141518]">
+              <p className="text-xs text-[#4A5752]">Ano de entrega</p>
+              <p className="mt-1 text-sm font-mono tabular-nums font-semibold text-[#111916]">
                 {project.year}
               </p>
             </div>
             <div>
-              <p className="text-xs text-[#52545C]">Desempenho</p>
-              <p className="mt-1 text-sm font-semibold text-[#1D4ED8]">
+              <p className="text-xs text-[#4A5752]">Desempenho</p>
+              <p className="mt-1 text-sm font-semibold text-[#0F766E]">
                 {project.performanceMetric}
               </p>
             </div>
           </div>
 
-          <p className="mt-6 text-base leading-relaxed text-[#141518] max-w-[68ch]">
+          <p className="mt-6 text-base leading-relaxed text-[#111916] max-w-[68ch]">
             {project.narrative}
           </p>
 
-          <div className="mt-6 pt-5 border-t border-[#E2E2DE] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-            <div className="text-xs text-[#52545C]">
-              <span className="font-semibold text-[#141518] mr-2">Materiais predominantes:</span>
+          <div className="mt-6 pt-5 border-t border-[#DCE3DF] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="text-xs text-[#4A5752]">
+              <span className="font-semibold text-[#111916] mr-2">Materiais predominantes:</span>
               {project.materials.join(' · ')}
             </div>
 
@@ -132,7 +132,7 @@ export function ProjectModal({ project, onClose, onSelectProject }: ProjectModal
               <button
                 type="button"
                 onClick={() => onSelectProject(prevProject)}
-                className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-[#141518] bg-white border border-[#E2E2DE] rounded-lg hover:border-[#141518] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
+                className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-[#111916] bg-white border border-[#DCE3DF] rounded-lg hover:border-[#0F766E] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E]"
               >
                 <ChevronLeft className="w-4 h-4" aria-hidden="true" />
                 <span>Anterior</span>
@@ -140,7 +140,7 @@ export function ProjectModal({ project, onClose, onSelectProject }: ProjectModal
               <button
                 type="button"
                 onClick={() => onSelectProject(nextProject)}
-                className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-[#141518] bg-white border border-[#E2E2DE] rounded-lg hover:border-[#141518] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1D4ED8]"
+                className="inline-flex items-center gap-1.5 px-3 py-2 text-xs font-medium text-[#111916] bg-white border border-[#DCE3DF] rounded-lg hover:border-[#0F766E] transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0F766E]"
               >
                 <span>Próximo</span>
                 <ChevronRight className="w-4 h-4" aria-hidden="true" />

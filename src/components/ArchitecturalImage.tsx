@@ -21,10 +21,10 @@ export function ArchitecturalImage({
       <div
         role="img"
         aria-label={alt}
-        className={`flex flex-col items-center justify-center bg-[#E9E9E4] text-[#52545C] p-6 border border-[#E2E2DE] ${className}`}
+        className={`flex flex-col items-center justify-center bg-[#E8ECEA] text-[#4A5752] p-6 border border-[#DCE3DF] ${className}`}
       >
-        <Building2 className="w-8 h-8 mb-3 stroke-[1.5] text-[#141518]" aria-hidden="true" />
-        <span className="font-display text-sm font-medium text-[#141518] text-center">
+        <Building2 className="w-8 h-8 mb-3 stroke-[1.5] text-[#0F766E]" aria-hidden="true" />
+        <span className="font-display text-sm font-medium text-[#111916] text-center">
           {fallbackTitle || alt}
         </span>
       </div>

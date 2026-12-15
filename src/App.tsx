@@ -18,7 +18,7 @@ export default function App() {
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
 
   return (
-    <div className="min-h-screen flex flex-col bg-[#F8F8F6] text-[#141518]">
+    <div className="min-h-screen flex flex-col bg-[#F4F6F5] text-[#111916]">
       <Header />
 
       <main className="flex-1">
