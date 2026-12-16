@@ -1,0 +1,6 @@
+{
+  "name": "Estúdio Mirante — Arquitetura e Interiores",
+  "description": "Estúdio de arquitetura contemporânea, design de interiores e espaços culturais em São Paulo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
